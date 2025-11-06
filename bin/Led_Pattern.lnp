@@ -1,0 +1,4 @@
+"..\bin\STARTUP.obj",
+"..\bin\main.obj" 
+TO "..\bin\Led_Pattern" 
+PRINT(".\Listings\Led_Pattern.m51") CODE( 0X0000-0X0FFF )
